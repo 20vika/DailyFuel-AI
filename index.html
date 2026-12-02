@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DailyFuel AI</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-shape shape-1"></div>
+  <div class="bg-shape shape-2"></div>
+  <div class="bg-shape shape-3"></div>
+
+  <header class="navbar">
+    <div class="logo-wrap">
+      <a href="index.html" class="logo-link">
+        <img src="assets/images/dailyfuel-icon-c.svg" alt="DailyFuel AI Icon" class="logo-icon-img" />
+        <div class="logo-text">
+          <span class="logo-main">DailyFuel</span>
+          <span class="logo-sub">AI</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="nav-actions">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#benefits">Benefits</a>
+        <a class="nav-btn" href="pages/auth.html">Get Started</a>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="theme-icon sun">☀</span>
+        <span class="theme-icon moon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <section class="hero-text">
+      <span class="hero-badge">Smart nutrition powered by AI</span>
+
+      <h1>Fuel smarter. Eat better. Plan with AI.</h1>
+
+      <p>
+        DailyFuel AI turns body data and goals into a personalized nutrition plan
+        through calorie calculation, macro guidance, and AI-powered meal suggestions.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn primary-btn" href="pages/auth.html">Start Planning</a>
+        <a class="btn secondary-btn" href="#how-it-works">See How It Works</a>
+      </div>
+
+      <div class="hero-mini-grid">
+        <div class="mini-box">
+          <strong>Goal-based</strong>
+          <span>Built around each user’s health target</span>
+        </div>
+        <div class="mini-box">
+          <strong>Structured</strong>
+          <span>Calories and macros are easy to follow</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-card" id="how-it-works">
+      <div class="card">
+        <div class="card-top">
+          <span class="card-tag">How it works</span>
+          <span class="card-status">3 Steps</span>
+        </div>
+
+        <h2>From body data to daily meal guidance</h2>
+
+        <div class="flow-list">
+          <div class="flow-item">
+            <div class="flow-number">1</div>
+            <div>
+              <h3>User Input</h3>
+              <p>Users enter age, weight, height, activity level, and nutrition goal.</p>
+            </div>
+          </div>
+
+          <div class="flow-item">
+            <div class="flow-number">2</div>
+            <div>
+              <h3>Nutrition Calculation</h3>
+              <p>The system calculates daily calories and creates a balanced macro target.</p>
+            </div>
+          </div>
+
+          <div class="flow-item">
+            <div class="flow-number">3</div>
+            <div>
+              <h3>AI Meal Generation</h3>
+              <p>DailyFuel AI suggests meals that match the user’s targets and preferences.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="benefits-section" id="benefits">
+    <div class="section-heading">
+      <span class="section-badge">Why DailyFuel AI</span>
+      <h2>A simpler way to make healthy decisions every day</h2>
+    </div>
+
+    <div class="features">
+      <div class="feature-box">
+        <div class="feature-icon feature-icon-orange">✦</div>
+        <h3>Personalized Experience</h3>
+        <p>Each plan adapts to the user's body data, daily routine, and health goal.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon feature-icon-pink">◔</div>
+        <h3>Clear Nutrition Guidance</h3>
+        <p>Calories and macros are organized in a way that is easy to understand and follow.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon feature-icon-blue">✧</div>
+        <h3>Faster Meal Planning</h3>
+        <p>Users can get meal ideas quickly without building a plan manually from scratch.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 DailyFuel AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

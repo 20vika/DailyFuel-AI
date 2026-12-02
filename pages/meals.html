@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DailyFuel AI | Meals</title>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="meals.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-wrap">
+            <a href="../index.html" class="logo-link">
+
+                <img src="../assets/images/dailyfuel-icon-c.svg" class="logo-icon-img">
+
+                <div class="logo-text">
+                    <span class="logo-main">DailyFuel</span>
+                    <span class="logo-sub">AI</span>
+                </div>
+
+            </a>
+        </div>
+
+        <div class="nav-actions">
+
+            <button onclick="goBack()" class="btn secondary-btn">
+                ← Back
+            </button>
+
+            <button onclick="logout()" class="btn primary-btn">
+                Log out
+            </button>
+
+            <button id="themeToggle" class="theme-toggle">
+                <span class="theme-icon sun">☀</span>
+                <span class="theme-icon moon">🌙</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <div class="layout">
+
+        <aside class="sidebar">
+
+            <nav>
+
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="progress.html" class="nav-link">Progress</a>
+                <a href="meals.html" class="nav-link active">Meals</a>
+                <!-- <a href="profile.html" class="nav-link">Profile</a> -->
+
+            </nav>
+
+        </aside>
+
+
+        <main class="main">
+
+            <h1 class="welcome">AI Meal Planner</h1>
+
+
+            <div class="meal-generator card">
+
+                <h3>Your Personalized Meal Plan</h3>
+
+                <p class="daily-target">
+                    Daily Target: <span id="dailyCalories">0</span> kcal
+                </p>
+                <!-- ========================= -->
+                <!-- CUSTOMIZE SECTION -->
+                <!-- ========================= -->
+
+                <div class="meal-customize">
+
+                    <h3 class="section-title">✨ Customize Your Meal Plan</h3>
+
+                    <!-- DISLIKES -->
+                    <div class="pref-block">
+                        <div class="pref-header">❌ Dislikes</div>
+                        <input id="dislikes" type="text" placeholder="fish, mushrooms...">
+                    </div>
+
+                    <!-- LIKES -->
+                    <div class="pref-block">
+                        <div class="pref-header">❤️ Preferred Foods</div>
+                        <input id="likes" type="text" placeholder="chicken, rice...">
+                    </div>
+
+                    <!-- DIET -->
+                    <div class="pref-block">
+                        <div class="pref-header">🎯 Diet Style</div>
+
+                        <div class="diet-options">
+                            <button>Balanced</button>
+                            <button>High Protein</button>
+                            <button>Low Carb</button>
+                            <button>Armenian</button>
+                        </div>
+
+                    </div>
+
+                    <!-- NOTES -->
+                    <div class="pref-block">
+                        <div class="pref-header">✍️ Extra Instructions</div>
+                        <textarea id="extra" placeholder="Simple meals, fast cooking..."></textarea>
+                    </div>
+
+                </div>
+                <div id="formError" class="form-error"></div>
+                <button onclick="generateMeals()" class="btn primary-btn generate-btn">
+                    Generate Meal Plan
+                </button>
+
+            </div>
+
+
+            <div class="meal-grid">
+
+                <div class="card meal-card">
+                    <h3>🥣 Breakfast</h3>
+                    <div class="meal-calories" id="breakfastCalories"></div>
+                    <ul id="breakfastList" class="food-list"></ul>
+                    <button onclick="replaceMeal('breakfast', event)" class="btn primary-btn">Replace Meal</button>
+                </div>
+
+                <div class="card meal-card">
+                    <h3>🍗 Lunch</h3>
+                    <div class="meal-calories" id="lunchCalories"></div>
+                    <ul id="lunchList" class="food-list"></ul>
+                    <button onclick="replaceMeal('lunch', event)" class="btn primary-btn">Replace Meal</button>
+                </div>
+
+                <div class="card meal-card">
+                    <h3>🍣 Dinner</h3>
+                    <div class="meal-calories" id="dinnerCalories"></div>
+                    <ul id="dinnerList" class="food-list"></ul>
+                    <button onclick="replaceMeal('dinner', event)" class="btn primary-btn">Replace Meal</button>
+                </div>
+
+                <div class="card meal-card">
+                    <h3>🍎 Snack</h3>
+                    <div class="meal-calories" id="snackCalories"></div>
+                    <ul id="snackList" class="food-list"></ul>
+                    <button onclick="replaceMeal('snack', event)" class="btn primary-btn">Replace Meal</button>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="meals.js"></script>
+
+</body>
+
+</html>

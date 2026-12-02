@@ -1,0 +1,272 @@
+/* ===============================
+PROGRESS GRID
+=============================== */
+
+.progress-layout {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 28px;
+
+    align-items: start;
+
+}
+
+/* track card centered */
+
+.track-card {
+
+    grid-column: 1 / -1;
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+/* ===============================
+SUMMARY CARD
+=============================== */
+
+.summary-card {
+
+    background: linear-gradient(180deg,
+            rgba(124, 92, 255, .12),
+            rgba(255, 60, 172, .06));
+
+    border: 1px solid var(--line);
+
+    padding: 28px;
+
+    border-radius: 22px;
+
+}
+
+.summary-card h3 {
+
+    font-size: 20px;
+
+    margin-bottom: 18px;
+
+}
+
+.summary-card p {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, .06);
+
+    font-size: 15px;
+
+}
+
+.summary-card span {
+
+    font-weight: 700;
+
+    color: #7c5cff;
+
+}
+
+/* ===============================
+HISTORY TABLE
+=============================== */
+
+.history-card {
+
+    padding: 28px;
+
+}
+
+.history-card h3 {
+
+    font-size: 20px;
+
+    margin-bottom: 18px;
+
+}
+
+.history-card table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+.history-card th {
+
+    text-align: left;
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    font-weight: 600;
+
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid var(--line);
+
+}
+
+.history-card td {
+
+    padding: 14px 0;
+
+    font-size: 15px;
+
+}
+
+/* colored metrics */
+
+.history-card td:nth-child(2) {
+
+    color: #7c5cff;
+    font-weight: 600;
+
+}
+
+.history-card td:nth-child(3) {
+
+    color: #ff7a18;
+    font-weight: 600;
+
+}
+
+.history-card td:nth-child(4) {
+
+    color: #3b82f6;
+    font-weight: 600;
+
+}
+
+/* row hover */
+
+.history-card tbody tr {
+
+    transition: .2s;
+
+}
+
+.history-card tbody tr:hover {
+
+    background: rgba(124, 92, 255, .05);
+
+}
+
+/* ===============================
+TRACK FORM
+=============================== */
+
+.track-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+    margin-top: 20px;
+
+}
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+}
+
+.form-group label {
+
+    font-size: 13px;
+
+    color: var(--muted);
+
+    font-weight: 600;
+
+}
+
+.form-group input {
+
+    padding: 12px 14px;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--line);
+
+    background: var(--surface-strong);
+
+    color: var(--text);
+
+    transition: .2s;
+
+}
+
+.form-group input:focus {
+
+    outline: none;
+
+    border-color: #7c5cff;
+
+    box-shadow: 0 0 0 2px rgba(124, 92, 255, .15);
+
+}
+
+/* save button */
+
+.save-btn {
+
+    margin-top: 20px;
+
+    align-self: flex-start;
+
+}
+
+/* ===============================
+CARD EFFECT
+=============================== */
+
+.card {
+
+    transition: .25s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+/* ===============================
+RESPONSIVE
+=============================== */
+
+@media(max-width:1000px) {
+
+    .progress-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .track-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

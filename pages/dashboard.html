@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DailyFuel Dashboard</title>
+
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo-wrap">
+            <a href="../index.html" class="logo-link">
+
+                <img src="../assets/images/dailyfuel-icon-c.svg" class="logo-icon-img">
+
+                <div class="logo-text">
+                    <span class="logo-main">DailyFuel</span>
+                    <span class="logo-sub">AI</span>
+                </div>
+
+            </a>
+        </div>
+
+        <div class="nav-actions">
+
+            <!-- <button onclick="goBack()" class="btn secondary-btn">
+                ← Back
+            </button> -->
+
+            <button onclick="logout()" class="btn primary-btn">
+                Log out
+            </button>
+
+            <button id="themeToggle" class="theme-toggle">
+                <span class="theme-icon sun">☀</span>
+                <span class="theme-icon moon">🌙</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <div class="layout">
+
+        <aside class="sidebar">
+
+            <nav>
+
+                <a href="dashboard.html" class="nav-link active">
+                    Dashboard
+                </a>
+
+                <a href="progress.html" class="nav-link">
+                    Progress
+                </a>
+
+                <a href="meals.html" class="nav-link">
+                    Meals
+                </a>
+
+                <!-- <a href="profile.html" class="nav-link">
+                    Profile
+                </a> -->
+
+            </nav>
+
+        </aside>
+
+
+        <main class="main">
+
+            <h1 class="welcome">Welcome back 👋</h1>
+
+
+            <!-- STATS -->
+
+            <section class="stats">
+
+                <div class="stat-card calories">
+                    <p>Calories Today</p>
+                    <h2 id="caloriesValue">0</h2>
+                </div>
+
+                <div class="stat-card protein">
+                    <p>Protein</p>
+                    <h2 id="proteinValue">0g</h2>
+                </div>
+
+                <div class="stat-card carbs">
+                    <p>Carbs</p>
+                    <h2 id="carbsValue">0g</h2>
+                </div>
+
+                <div class="stat-card fat">
+                    <p>Fat</p>
+                    <h2 id="fatValue">0g</h2>
+                </div>
+
+            </section>
+
+            <section class="grid">
+
+                <!-- WEIGHT CHART -->
+
+                <div class="card chart">
+
+                    <h3>Weight Progress</h3>
+
+                    <canvas id="weightChart"></canvas>
+
+                </div>
+
+
+                <!-- MACRO CHART -->
+
+                <div class="card macro-card">
+
+                    <h3>Macro Distribution</h3>
+
+                    <canvas id="macroChart"></canvas>
+
+                </div>
+
+
+                <!-- GOAL PROGRESS -->
+
+                <div class="card goal-card">
+
+                    <h3>Goal Progress</h3>
+
+                    <div class="goal-container">
+
+                        <div class="goal-ring">
+
+                            <svg viewBox="0 0 120 120">
+
+                                <defs>
+                                    <linearGradient id="goalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#ff6a00" />
+                                        <stop offset="100%" stop-color="#7c5cff" />
+                                    </linearGradient>
+                                </defs>
+
+                                <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+                                <circle class="ring-progress" cx="60" cy="60" r="52"></circle>
+
+                            </svg>
+
+                            <div id="goalPercent">0%</div>
+
+                        </div>
+
+                        <div class="goal-info">
+
+                            <p><span>Start</span> <span id="startWeight">-</span> kg</p>
+                            <p><span>Current</span> <span id="currentWeight">-</span> kg</p>
+                            <p><span>Goal</span> <span id="goalWeight">-</span> kg</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STREAK -->
+
+                <div class="card streak-card">
+
+                    <h3>Tracking Streak</h3>
+
+                    <div id="streakNumber" class="streak-number">
+                        🔥 0 Days
+                    </div>
+
+                    <p id="streakMessage"></p>
+
+                </div>
+                <div class="card ai-card">
+                    <h3>AI Progress Coach</h3>
+                    <p id="aiInsight">Analyzing your progress...</p>
+                </div>
+                <div class="card plateau-card">
+                    <h3>Plateau Detection</h3>
+                    <p id="plateauMessage">Analyzing weight trend...</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+
+    <div class="mobile-nav">
+
+        <button>Dashboard</button>
+        <button>Progress</button>
+        <button>Meals</button>
+
+    </div>
+
+    <script src="../script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dropCIcon" x1="12" y1="10" x2="68" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="0.5" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 8C30 21 18 33 18 46C18 59 28 68 40 68C52 68 62 59 62 46C62 33 50 21 40 8Z" fill="url(#dropCIcon)"/>
+  <path d="M33 52V28H41C48 28 53 32.5 53 40C53 47.5 48 52 41 52H33Z" fill="white"/>
+</svg>
